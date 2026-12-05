@@ -1,0 +1,10 @@
+{
+  "id": "case_algo",
+  "note": "算法工程师校招（英文 JD），虚构数据",
+  "resume": "Zhao Lei\nEducation\nMSc in Computer Science, Example University, 2024-2026\nExperience\nMachine Learning Intern, Example AI Lab, 2025.05-2025.09\n- Fine-tuned a 7B LLM with LoRA on 20k instruction samples using PyTorch\n- Built an evaluation pipeline that cut manual review time by 40%\nProjects\nRetrieval-augmented QA system\n- Implemented dense retrieval with FAISS and a reranker, improving top-5 recall from 0.61 to 0.78\nSkills\nPython, PyTorch, Transformers, FAISS, Linux, Git",
+  "jd": "Machine Learning Engineer (New Grad)\nRequirements:\nMS or PhD in Computer Science or related field\nStrong programming skills in Python\nHands-on experience with PyTorch or TensorFlow\nExperience with large language models or NLP\nFamiliarity with distributed training\nExperience deploying models to production is a plus\nGood communication skills in English",
+  "gold_requirements": ["MS or PhD in Computer Science or related field", "Strong programming skills in Python", "PyTorch or TensorFlow experience", "Experience with large language models or NLP", "Familiarity with distributed training", "Deploying models to production (plus)", "Good communication skills in English"],
+  "answers": [
+    {"question": "Tell me about your LoRA fine-tuning project. What would you do differently?", "type": "resume_deep_dive", "answer": "I fine-tuned a 7B model with LoRA rank 16 on 20k samples. I tuned the learning rate and evaluated on a held-out set. Next time I would clean the data more carefully because some samples were noisy, and I would compare against full fine-tuning on a smaller model."}
+  ]
+}
